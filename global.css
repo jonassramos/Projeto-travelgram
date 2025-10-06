@@ -2,6 +2,7 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+
   
 }
 
@@ -14,9 +15,9 @@
   --text-color-primary:#313131;
   --text-color-secondary:#6c6c6c;
   --font-family:"Poppins", sans-serif;
-  --text-lg:bold 32% var(--font-family);
-  --text-md:14px/175% var(--font-family);
-  --text-sm:12px/175% var(--font-family);
+  --text-lg:bold 32px var(--font-family);
+  --text-md:14px/170% var(--font-family);
+  --text-sm:12px/170% var(--font-family);
   --text:16px 1.5 var(--font-family); 
 }
 
